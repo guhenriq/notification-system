@@ -1,0 +1,7 @@
+RABBITMQ_USERNAME = 'bjnuffmq'
+RABBITMQ_PASSWORD = 'gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7'
+RABBITMQ_CONNECTION_STRING = f'amqp://{RABBITMQ_USERNAME}:{RABBITMQ_PASSWORD}@jaragua-01.lmq.cloudamqp.com:5672/bjnuffmq'
+RABBITMQ_QUEUE_NOTIFICATION_ENTRY = 'fila.notificacao.entrada.gustavo'
+RABBITMQ_QUEUE_NOTIFICATION_RETRY = 'fila.notificacao.retry.gustavo'
+RABBITMQ_QUEUE_NOTIFICATION_VALIDATION = 'fila.notificacao.validacao.gustavo'
+RABBITMQ_QUEUE_NOTIFICATION_DLQ = 'fila.notificacao.dlq.gustavo'

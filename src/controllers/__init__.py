@@ -1,0 +1,12 @@
+from .send_notification_controller import SendNotificationController
+from .get_notification_status_controller import GetNotificationStatusController
+from src.services.notification_service import NotificationService
+from src.infra.repositories.in_memory_notification_repo import InMemoryNotificationRepo
+from src.infra.providers.rabbitmq import RabbitMQProvider
+
+in_memory_notification_repo = InMemoryNotificationRepo()
+rabbitmq_provider = RabbitMQProvider()
+notification_service = NotificationService(in_memory_notification_repo, rabbitmq_provider)
+
+send_notification_controller = SendNotificationController(notification_service)
+get_notification_status_controller = GetNotificationStatusController(notification_service)
